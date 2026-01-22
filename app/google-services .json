@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1023120715608",
+    "firebase_url": "https://foodcrudapp-2d817-default-rtdb.firebaseio.com",
+    "project_id": "foodcrudapp-2d817",
+    "storage_bucket": "foodcrudapp-2d817.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023120715608:android:b9f6ac9f885b655ecfbf2d",
+        "android_client_info": {
+          "package_name": "com.example.foodcrudapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvvoJ3SXAeOeUCLooGU6-9kpbSNMpL-wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023120715608:android:ffa3daccf6f1cdf3cfbf2d",
+        "android_client_info": {
+          "package_name": "com.example.foodcrudapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvvoJ3SXAeOeUCLooGU6-9kpbSNMpL-wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

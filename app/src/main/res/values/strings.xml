@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">FoodCrudApp</string>
+
+    <string name="user_id">User ID (for Update/Delete)</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+
+    <string name="add_user">Add User</string>
+    <string name="update_user">Update User</string>
+    <string name="delete_user">Delete User</string>
+
+</resources>
